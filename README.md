@@ -1,5 +1,7 @@
 Log Analyzer Final Project
-Project Description
+
+Project Description:
+
 This project compares a baseline log analyzer implementation with an optimized version designed to improve performance when processing large log files.
 
 The baseline implementation stores IP address counts using a linked list and performs linear searches to locate existing entries. As the number of unique IP addresses grows, lookup operations become increasingly expensive because the entire list may need to be traversed for each record.
